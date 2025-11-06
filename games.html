@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Games – EcoLearn</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">🌱 EcoLearn</h1>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="games.html" class="active">Games</a></li>
+        <li><a href="leaderboard.html">Leaderboard</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="redeem.html">Redeem</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="content">
+  <h2>Eco Activities & Games</h2>
+  <p>Play fun quizzes and challenges to earn eco points!</p>
+
+  <!-- ✅ QUIZ GAME -->
+  <div class="game-box">
+    <h3>♻ Quick Quiz</h3>
+    <p id="question">What type of waste is a plastic bottle?</p>
+    <button onclick="checkAnswer('recyclable')">Recyclable</button>
+    <button onclick="checkAnswer('organic')">Organic</button>
+    <button onclick="checkAnswer('hazardous')">Hazardous</button>
+    <p id="result"></p>
+  </div>
+
+  <!-- ✅ DRAG & DROP SORTING GAME -->
+  <div class="game-box">
+    <h3>🗑 Sort the Waste</h3>
+    <p>Drag the item into the correct bin:</p>
+
+    <div class="drag-items">
+      <div class="item" draggable="true" id="banana">🍌 Banana Peel</div>
+      <div class="item" draggable="true" id="bottle">🥤 Plastic Bottle</div>
+    </div>
+
+    <div class="bins">
+      <div class="bin" id="organic">Organic Bin</div>
+      <div class="bin" id="recycle">Recycle Bin</div>
+    </div>
+
+    <p id="sortResult"></p>
+  </div>
+
+  <!-- ✅ CLICK-TO-SAVE ENERGY GAME -->
+  <div class="game-box">
+    <h3>💡 Save Energy!</h3>
+    <p>Click the bulbs to turn them OFF. Every off bulb earns 5 points.</p>
+    <div id="bulbGame">
+      <span class="bulb" onclick="turnOff(this)">💡</span>
+      <span class="bulb" onclick="turnOff(this)">💡</span>
+      <span class="bulb" onclick="turnOff(this)">💡</span>
+      <span class="bulb" onclick="turnOff(this)">💡</span>
+    </div>
+    <p id="bulbMsg"></p>
+  </div>
+
+</section>
+
+
+  <footer>
+    <p>“Every small action counts.”</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Leaderboard – EcoLearn</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <nav class="navbar">
+    <h1 class="logo">🌱 EcoLearn</h1>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="games.html">Games</a></li>
+      <li><a href="leaderboard.html" class="active">Leaderboard</a></li>
+      <li><a href="resources.html">Resources</a></li>
+      <li><a href="redeem.html">Redeem</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="leaderboard-hero">
+  <h2>🏆 Leaderboard</h2>
+  <p>Top Eco-Warriors who earn points by completing challenges and games.</p>
+</section>
+
+<section class="leaderboard-container">
+  <table id="leaderboardTable">
+    <thead>
+      <tr>
+        <th>Rank</th>
+        <th>Name</th>
+        <th>Points</th>
+      </tr>
+    </thead>
+    <tbody>
+    </tbody>
+  </table>
+</section>
+
+<footer>
+  <p>&copy; 2025 EcoLearn | Keep saving the planet!</p>
+</footer>
+
+<script>
+  // Default mock data if nothing in storage
+  const defaultPlayers = [
+    { name: "Rahul", points: 120 },
+    { name: "Ananya", points: 90 },
+    { name: "Vikram", points: 80 },
+    { name: "Priya", points: 60 },
+    { name: "Aditi", points: 40 }
+  ];
+
+  // Check saved data
+  let players = JSON.parse(localStorage.getItem("leaderboardData")) || defaultPlayers;
+
+  // Sort highest points first
+  players.sort((a, b) => b.points - a.points);
+
+  const tableBody = document.querySelector("#leaderboardTable tbody");
+
+  players.forEach((player, index) => {
+    const row = document.createElement("tr");
+    row.innerHTML = `
+      <td>${index + 1}</td>
+      <td>${player.name}</td>
+      <td>${player.points}</td>
+    `;
+    tableBody.appendChild(row);
+  });
+</script>
+
+</body>
+</html>

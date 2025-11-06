@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Redeem Rewards – EcoLearn</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+  <nav class="navbar">
+    <h1 class="logo">🌱 EcoLearn</h1>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="games.html">Games</a></li>
+      <li><a href="leaderboard.html">Leaderboard</a></li>
+      <li><a href="resources.html">Resources</a></li>
+      <li><a href="redeem.html" class="active">Redeem</a></li>
+      <li><a href="contact.html">Contact</a></li>
+
+    </ul>
+  </nav>
+</header>
+
+<section class="content">
+  <h2>Redeem Your Eco Points</h2>
+  <p>Your Current Points: <strong id="totalPoints">0</strong></p>
+
+  <div class="reward-box">
+    <h3>♻ Eco Badge</h3>
+    <p>Cost: 30 Points</p>
+    <button onclick="redeemReward(30, 'Eco Badge')">Redeem</button>
+  </div>
+
+  <div class="reward-box">
+    <h3>🌿 Green Ambassador Certificate</h3>
+    <p>Cost: 60 Points</p>
+    <button onclick="redeemReward(60, 'Green Ambassador Certificate')">Redeem</button>
+  </div>
+
+  <div class="reward-box">
+    <h3>🌍 Tree Plantation Token</h3>
+    <p>Cost: 100 Points</p>
+    <button onclick="redeemReward(100, 'Tree Plantation Token')">Redeem</button>
+  </div>
+
+  <h3 style="margin-top: 2rem;">Your Rewards:</h3>
+  <ul id="rewardList"></ul>
+</section>
+
+<footer>
+  <p>“Every point you earn brings us closer to a greener world.”</p>
+</footer>
+
+</body>
+</html>
